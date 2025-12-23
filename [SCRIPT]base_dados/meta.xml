@@ -1,0 +1,6 @@
+<meta>
+    <info author="Gemini" type="script" version="1.0" name="Database Central" />
+    <script src="save_system.lua" type="server" />
+    
+    <export function="getPlayerID" type="server" />
+</meta>
